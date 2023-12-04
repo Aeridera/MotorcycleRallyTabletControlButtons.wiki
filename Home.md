@@ -45,6 +45,7 @@ I've published both the CAD files, in case you want to modify the design, and th
 * 6     Brown & White
 * GND   Blue
 * VCC   Brown
+
 All you're doing for each button is shorting the respective pin to the ground so that the microcontroller knows that a button has been pressed.
 
 When I was assembling the four button ones I did a ground wire onto one pin of each button, feeding the wires from inside to out through the holes in the housing. Then I did the same with one wire to each remaining pin of the buttons to the respective pin of the microcontroller, and when I was all done, pushed the buttons into the housing. They're more press-fit than screw-in. Note that it's the microcontroller pin that determines what each button does, so if you want to change them, either swap wires, or swap it in the ino code and update the microcontroller!
