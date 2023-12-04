@@ -48,6 +48,8 @@ I've published both the CAD files, in case you want to modify the design, and th
 
 All you're doing for each button is shorting the respective pin to the ground so that the microcontroller knows that a button has been pressed.
 
+![](https://github.com/Aeridera/MotorcycleRallyTabletControlButtons/blob/main/Pictures/Wiring.jpeg)
+
 When I was assembling the four button ones I did a ground wire onto one pin of each button, feeding the wires from inside to out through the holes in the housing. Then I did the same with one wire to each remaining pin of the buttons to the respective pin of the microcontroller, and when I was all done, pushed the buttons into the housing. They're more press-fit than screw-in. Note that it's the microcontroller pin that determines what each button does, so if you want to change them, either swap wires, or swap it in the ino code and update the microcontroller!
 
 # Waterproofing
@@ -61,3 +63,4 @@ That's it! Here are some photographs of how it should look, I hope all of this i
 ![](https://github.com/Aeridera/MotorcycleRallyTabletControlButtons/blob/main/Pictures/Assembled%20and%20partial%20assembled.jpeg)
 ![](https://github.com/Aeridera/MotorcycleRallyTabletControlButtons/blob/main/Pictures/Super%20Tenere%20version.jpeg)
 ![](https://github.com/Aeridera/MotorcycleRallyTabletControlButtons/blob/main/Pictures/Two%20R1200GS%20alternatives.jpeg)
+![](https://github.com/Aeridera/MotorcycleRallyTabletControlButtons/blob/main/Pictures/Super%20Tenere.jpeg)
