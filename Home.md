@@ -7,6 +7,8 @@ While commercial solutions are available, and in some cases are better quality t
 
 It's worth noting that I've built it in line with my skills and experience - there are better and cheaper ways for certain, but this is my way.
 
+All the files are [here.](https://github.com/Aeridera/MotorcycleRallyTabletControlButtons/tree/main)
+
 # Hardware
 * Samsung Galaxy Tab Active 2 SM-T395. I bought mine second-hand on eBay for £53.99 in April 2023. While now slightly old, it's an ideal low-cost tablet for this kind of thing because it runs the Android operating system and is waterproof (IP68).
 * A USB on-the-go (OTG) charger for the tablet. Although there are pogo dock pins on the long edge of the case, they won't allow a fast enough charging rate to keep the tablet topped up while navigating on full brightness. You can't use a normal USB charger because both the charging cable and the cable to the buttons need the USB-C port on the bottom of the tablet. An on-the-go adapter, from Amazon or eBay, will allow you to connect both to the same port.
