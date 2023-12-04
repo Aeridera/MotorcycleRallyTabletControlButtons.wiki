@@ -1,7 +1,7 @@
 # What is this, and why did I create it?
 This GitHub project provides the code, hardware list and instructions to build a set of buttons to mount on your motorcycle and control a roadbook navigation app while you're riding.
 
-I built this to work with the app provided by [RallyMoto](https://rallymoto.co.uk/) ahead of doing their [Adventure Spec Wales 500 event](https://rallymoto.co.uk/wales-500/) in July 2023. I planned to use a tablet to display the roadbook on my 2008 BMW R1200GS. Still, I wanted a better solution to advance the instructions and adjust the trip meter than using the touchscreen, especially with the complications of wearing gloves and having rain on the screen.
+I built this to work with the app provided by [RallyMoto](https://rallymoto.co.uk/) ahead of doing their [Adventure Spec Wales 500 event](https://rallymoto.co.uk/wales-500/) in July 2023. I planned to use a tablet to display the roadbook on my 2008 BMW R1200GS, but I wanted a better solution to advance the instructions and adjust the trip meter than using the touchscreen, especially with the complications of wearing gloves and having rain on the screen.
 
 While commercial solutions are available, and in some cases are better quality than this solution, they are somewhat expensive. I have no interest in making a profit from the solution I've put together and sadly I don't have time to build them for everyone, so I wanted to present it in a way anyone else can build if they want to, with as few specialist skills as possible.
 
