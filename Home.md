@@ -3,7 +3,7 @@ This GitHub project provides the code, hardware list and instructions to build a
 
 I built this to work with the app provided by [RallyMoto](https://rallymoto.co.uk/) ahead of doing their [Adventure Spec Wales 500 event](https://rallymoto.co.uk/wales-500/) in July 2023. I planned to use a tablet to display the roadbook on my 2008 BMW R1200GS. Still, I wanted a better solution to advance the instructions and adjust the trip meter than using the touchscreen, especially with the complications of wearing gloves and having rain on the screen.
 
-While commercial solutions are available, and in some cases are better quality than this solution, they are somewhat expensive. I have no interest in making a profit from the solution I've put together, so I wanted to present it in a way anyone else can build if they want to, with as few specialist skills as possible.
+While commercial solutions are available, and in some cases are better quality than this solution, they are somewhat expensive. I have no interest in making a profit from the solution I've put together, and I sadly don't have time to build them for everyone, so I wanted to present it in a way anyone else can build if they want to, with as few specialist skills as possible.
 
 It's worth noting that I've built it in line with my skills and experience - there are better and cheaper ways for certain, but this is my way.
 
@@ -24,3 +24,27 @@ I have made plastic housings for my R1200GS and for my friend's Super Teneres.
 * The Super Tenere version uses all four buttons, to advance and return both the roadbook and trip meter. It mounts on the handlebars adjacent to the indicator switch.
 
 In retrospect the four-button version is superior.
+
+I designed the files using [Autodesk Fusion 360](https://www.autodesk.co.uk/products/fusion-360/overview) CAD software, which is free for personal use. I 3D printed the parts, using my [Prusa i3s](https://www.prusa3d.com/category/3d-printers/) and the PrusaSlicer software, and PETG filament.
+
+I've published both the CAD files, in case you want to modify the design, and the sliced STL files, in case you just want to print the designs as they are, or send them to a printing service like [this one](https://i.materialise.com/en/3dprint) - I have no affiliation and give no endorsement, I haven't used their services.
+
+# Assembly
+1. Install the latest version of the RallyMoto [app](https://rallymoto.co.uk/the-latest-rallymoto-digital-roadbook-app-is-live/) on your tablet. Load up the example roadbook and get a feel for how it works just using the touchscreen.
+2. Load the .ino software onto the microcontroller. Don't worry, it's not hard - you'll need the [Arduino IDE](https://www.arduino.cc/en/software) installed on your PC or laptop, and to connect the microcontroller to your PC or laptop using a USB cable. There's a full guide on how to do it [here](https://docs.arduino.cc/learn/starting-guide/the-arduino-software-ide), so follow that, but essentially, open the ino file in the IDE software, select your board type from the menu, and then upload it - finished.
+3. 3D print, or have printed by a service, the plastic housing parts.
+3. Start doing the soldering. The wiring colours I used are these:
+* GND   Orange & White
+* 2     Orange
+* 3     Green
+* 4     Blue & White
+* 5     Green & White
+* 6     Brown & White
+* GND   Blue
+* VCC   Brown
+All you're doing for each button is shorting the respective pin to the ground so that the microcontroller knows that a button has been pressed.
+
+When I was assembling the four button ones I did a ground wire onto one pin of each button, feeding the wires from inside to our through the holes in the housing. Then I did the same with one wire to each remaining pin of the buttons to the respective pin of the microcontroller, and when I was all done, pushed the buttons into the housing. They're more press-fit than screw-in. Note that it's the microcontroller pin that determines what each button does, so if you want to change them, either swap wires, or swap it in the ino code and update the microcontroller!
+
+That's it! Here are some photographs of how it should look:
+
