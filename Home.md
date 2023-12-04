@@ -3,7 +3,7 @@ This GitHub project provides the code, hardware list and instructions to build a
 
 I built this to work with the app provided by [RallyMoto](https://rallymoto.co.uk/) ahead of doing their [Adventure Spec Wales 500 event](https://rallymoto.co.uk/wales-500/) in July 2023. I planned to use a tablet to display the roadbook on my 2008 BMW R1200GS. Still, I wanted a better solution to advance the instructions and adjust the trip meter than using the touchscreen, especially with the complications of wearing gloves and having rain on the screen.
 
-While commercial solutions are available, and in some cases are better quality than this solution, they are somewhat expensive. I have no interest in making a profit from the solution I've put together, and I sadly don't have time to build them for everyone, so I wanted to present it in a way anyone else can build if they want to, with as few specialist skills as possible.
+While commercial solutions are available, and in some cases are better quality than this solution, they are somewhat expensive. I have no interest in making a profit from the solution I've put together and sadly I don't have time to build them for everyone, so I wanted to present it in a way anyone else can build if they want to, with as few specialist skills as possible.
 
 It's worth noting that I've built it in line with my skills and experience - there are better and cheaper ways for certain, but this is my way.
 
@@ -45,7 +45,10 @@ I've published both the CAD files, in case you want to modify the design, and th
 * VCC   Brown
 All you're doing for each button is shorting the respective pin to the ground so that the microcontroller knows that a button has been pressed.
 
-When I was assembling the four button ones I did a ground wire onto one pin of each button, feeding the wires from inside to our through the holes in the housing. Then I did the same with one wire to each remaining pin of the buttons to the respective pin of the microcontroller, and when I was all done, pushed the buttons into the housing. They're more press-fit than screw-in. Note that it's the microcontroller pin that determines what each button does, so if you want to change them, either swap wires, or swap it in the ino code and update the microcontroller!
+When I was assembling the four button ones I did a ground wire onto one pin of each button, feeding the wires from inside to out through the holes in the housing. Then I did the same with one wire to each remaining pin of the buttons to the respective pin of the microcontroller, and when I was all done, pushed the buttons into the housing. They're more press-fit than screw-in. Note that it's the microcontroller pin that determines what each button does, so if you want to change them, either swap wires, or swap it in the ino code and update the microcontroller!
+
+# Waterproofing
+When I used this in the event I just put the controller inside two plastic bags and zip-tied it inside my fairing. I wanted to do that thinking I might modify it further, but if you're doing it, I'd recommend [potting](https://en.wikipedia.org/wiki/Potting_(electronics)) the whole controller in epoxy instead, just to be sure.
 
 # Use
 Plug the microcontroller into the tablet via the on-the-go adapter, launch the RallyMoto app and open a roadbook. When you use the buttons the roadbook and trip will both adjust.
