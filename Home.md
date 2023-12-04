@@ -23,7 +23,7 @@ I have made plastic housings for my R1200GS and for my friend's Super Teneres.
 * The GS version is just two buttons, to advance and return the roadbook. It fits in place of the stock foglight switch.
 * The Super Tenere version uses all four buttons, to advance and return both the roadbook and trip meter. It mounts on the handlebars adjacent to the indicator switch.
 
-In retrospect the four-button version is superior.
+In retrospect the four-button version is superior. For reference, f3d files are 3D CAD models you can edit, stl files are GCode files that you wouldn't normally edit, but you can send directly to a 3D printer.
 
 I designed the files using [Autodesk Fusion 360](https://www.autodesk.co.uk/products/fusion-360/overview) CAD software, which is free for personal use. I 3D printed the parts, using my [Prusa i3s](https://www.prusa3d.com/category/3d-printers/) and the PrusaSlicer software, and PETG filament.
 
@@ -46,5 +46,11 @@ All you're doing for each button is shorting the respective pin to the ground so
 
 When I was assembling the four button ones I did a ground wire onto one pin of each button, feeding the wires from inside to our through the holes in the housing. Then I did the same with one wire to each remaining pin of the buttons to the respective pin of the microcontroller, and when I was all done, pushed the buttons into the housing. They're more press-fit than screw-in. Note that it's the microcontroller pin that determines what each button does, so if you want to change them, either swap wires, or swap it in the ino code and update the microcontroller!
 
-That's it! Here are some photographs of how it should look:
+# Use
+Plug the microcontroller into the tablet via the on-the-go adapter, launch the RallyMoto app and open a roadbook. When you use the buttons the roadbook and trip will both adjust.
 
+That's it! Here are some photographs of how it should look, I hope all of this is useful to someone!
+
+![](https://github.com/Aeridera/MotorcycleRallyTabletControlButtons/blob/main/Assembled%20and%20partial%20assembled.jpeg)
+![](https://github.com/Aeridera/MotorcycleRallyTabletControlButtons/blob/main/Super%20Tenere%20version.jpeg)
+![](https://github.com/Aeridera/MotorcycleRallyTabletControlButtons/blob/main/Two%20R1200GS%20alternatives.jpeg)
