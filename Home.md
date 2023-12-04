@@ -19,8 +19,9 @@ It's worth noting that I've built it in line with my skills and experience - the
 There's only one software file for this, which is [this one.](https://github.com/Aeridera/MotorcycleRallyTabletControlButtons/blob/5deb3e61a708831cfadbf4d9adf035d723528dca/Software/RoadbookRemote.ino) There are lots of inline comments explaining what each line does. You can modify it if you like, to change button assignments or timeouts perhaps, but for the basics, there is no need to change anything at all.
 
 # 3D design.
-I have made plastic housings for my R1200GS and for my friend's Super Teneres.
-* The GS version is just two buttons, to advance and return the roadbook. It fits in place of the stock foglight switch.
+I have made plastic housings for my R1200GS, for my friend's Super Teneres, and a generic mirror stalk version.
+![](https://github.com/Aeridera/MotorcycleRallyTabletControlButtons/blob/main/Pictures/Housings.png)
+* The GS and mirror stalk versions are just two buttons, to advance and return the roadbook. It fits in place of the stock foglight switch.
 * The Super Tenere version uses all four buttons, to advance and return both the roadbook and trip meter. It mounts on the handlebars adjacent to the indicator switch.
 
 In retrospect the four-button version is superior. For reference, f3d files are 3D CAD models you can edit, stl files are GCode files that you wouldn't normally edit, but you can send directly to a 3D printer.
